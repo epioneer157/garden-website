@@ -47,21 +47,26 @@
           <h2 id="preview-title">A look inside the app</h2>
           <p>See how Garden, Todo, and Journal bring your raised beds, tasks, and photos together.</p>
         </div>
-        <div class="demo">
-          <div class="demo-tabs" aria-label="App screenshots">
-            <a id="garden-tab" href="#garden-panel">Garden</a>
-            <a id="todo-tab" href="#todo-panel">Todo</a>
-            <a id="journal-tab" href="#journal-panel">Journal</a>
+        <div class="app-preview" data-front="garden">
+          <figure class="screenshot-stack">
+            <div class="screenshot-stage">
+              <div class="screenshot-frame" data-screen="garden">
+                <img src="assets/preview-garden.webp" width="644" height="1400" loading="lazy" decoding="async" alt="Garden screen showing bed, plot, and seed totals above the raised bed list.">
+              </div>
+              <div class="screenshot-frame" data-screen="todo">
+                <img src="assets/preview-todo.webp" width="644" height="1400" loading="lazy" decoding="async" alt="Todo screen showing dated garden tasks grouped by month, with plant tags and completion controls.">
+              </div>
+              <div class="screenshot-frame" data-screen="journal">
+                <img src="assets/preview-journal.webp" width="644" height="1400" loading="lazy" decoding="async" alt="Journal screen showing dated notes and photos of a snap pea harvest, tomato staking, radish sprouts, and fall carrot planting.">
+              </div>
+            </div>
+            <figcaption>Screenshots with sample data</figcaption>
+          </figure>
+          <div class="screenshot-controls" role="group" aria-label="Bring a screenshot to the front" hidden>
+            <button type="button" data-show="garden" aria-pressed="true">Garden</button>
+            <button type="button" data-show="todo" aria-pressed="false">Todo</button>
+            <button type="button" data-show="journal" aria-pressed="false">Journal</button>
           </div>
-          <section class="demo-panel" id="garden-panel" aria-labelledby="garden-tab">
-            <img src="assets/preview-garden.webp" width="644" height="1400" loading="lazy" decoding="async" alt="Garden screen showing bed, plot, and seed totals above the raised bed list.">
-          </section>
-          <section class="demo-panel" id="todo-panel" aria-labelledby="todo-tab">
-            <img src="assets/preview-todo.webp" width="644" height="1400" loading="lazy" decoding="async" alt="Todo screen showing dated garden tasks grouped by month, with plant tags and completion controls.">
-          </section>
-          <section class="demo-panel" id="journal-panel" aria-labelledby="journal-tab">
-            <img src="assets/preview-journal.webp" width="644" height="1400" loading="lazy" decoding="async" alt="Journal screen showing dated notes and photos of a snap pea harvest, tomato staking, radish sprouts, and fall carrot planting.">
-          </section>
         </div>
       </div>
     </section>
