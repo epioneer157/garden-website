@@ -92,8 +92,8 @@ h2 { margin-block: 0.55rem 0.9rem; font-size: clamp(2.35rem, 4.5vw, 4.25rem); li
   transform: translate(-50%, -50%) rotate(var(--angle));
 }
 .screenshot-frame img { width: 100%; height: auto; }
-.screenshot-frame[data-screen="garden"] { --position: 50%; --angle: 0deg; top: 48%; z-index: 2; }
-.screenshot-frame[data-screen="todo"] { --position: 22%; --angle: -10deg; }
+.screenshot-frame[data-screen="garden"] { --position: 22%; --angle: -10deg; }
+.screenshot-frame[data-screen="bed"] { --position: 50%; --angle: 0deg; top: 48%; z-index: 2; }
 .screenshot-frame[data-screen="journal"] { --position: 78%; --angle: 10deg; }
 .screenshot-stack figcaption {
   padding: 0.15rem 0.75rem 0.8rem;
