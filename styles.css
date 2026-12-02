@@ -46,18 +46,27 @@ h1 em { color: var(--olive-light); font-weight: 400; }
 .hero-photo { border-radius: 0.85rem; overflow: hidden; background: #58643a; }
 .hero-photo img { width: 100%; height: auto; }
 
-.preview { padding-block: clamp(3.2rem, 7vw, 6rem); border-block: 1px solid var(--line); background: var(--section); }
+.preview {
+  color-scheme: light;
+  --preview-ink: #222618;
+  --focus: #52611e;
+  padding-block: clamp(3.2rem, 7vw, 6rem);
+  border-block: 1px solid #d9d1ba;
+  background: #f7f3e5;
+  color: var(--preview-ink);
+}
 .preview-layout { display: grid; grid-template-columns: minmax(0, 0.7fr) minmax(0, 1.3fr); gap: clamp(1.5rem, 5vw, 4.5rem); align-items: center; }
 h2 { margin-block: 0.55rem 0.9rem; font-size: clamp(2.35rem, 4.5vw, 4.25rem); line-height: 1.02; letter-spacing: -0.055em; }
-.preview-copy p:last-child, .feature-grid article > p:last-child { color: var(--muted); }
-.preview-copy p:last-child { max-width: 33ch; }
+.preview-copy .eyebrow { color: #52611e; }
+.preview-copy p:last-child { max-width: 33ch; color: #48523e; }
+.feature-grid article > p:last-child { color: var(--muted); }
 .app-preview { width: 100%; max-width: 44rem; justify-self: center; }
 .screenshot-stack {
   overflow: hidden;
   border-radius: clamp(0.9rem, 3vw, 2rem);
   background: radial-gradient(ellipse at top left, #dce5c9, transparent 65%),
     radial-gradient(ellipse at top right, #ead8b9, transparent 70%), #e6e6d2;
-  box-shadow: 0 0.85rem 2rem #0004;
+  box-shadow: 0 0.85rem 2rem #514b3326;
 }
 .screenshot-stage { position: relative; isolation: isolate; aspect-ratio: 1.2; }
 .screenshot-stage::before, .screenshot-stage::after {
@@ -105,9 +114,9 @@ h2 { margin-block: 0.55rem 0.9rem; font-size: clamp(2.35rem, 4.5vw, 4.25rem); li
   width: min(100%, 24rem);
   margin: 0.85rem auto 0;
   padding: 0.25rem;
-  border: 1px solid var(--line);
+  border: 1px solid #c3beaa;
   border-radius: 0.65rem;
-  background: var(--field);
+  background: #efead9;
 }
 .screenshot-controls button {
   flex: 1;
@@ -117,13 +126,13 @@ h2 { margin-block: 0.55rem 0.9rem; font-size: clamp(2.35rem, 4.5vw, 4.25rem); li
   border: 0;
   border-radius: 0.4rem;
   background: transparent;
-  color: var(--ink);
+  color: var(--preview-ink);
   font-size: 0.9rem;
   font-weight: 700;
   cursor: pointer;
 }
 .screenshot-controls button:hover { text-decoration: underline; }
-.screenshot-controls [aria-pressed="true"] { background: var(--olive); color: var(--paper); }
+.screenshot-controls [aria-pressed="true"] { background: var(--olive); }
 .features { padding-block: clamp(3.2rem, 7vw, 6rem); }
 .features h2 { margin: 0 0 1.6rem; }
 .feature-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(1.2rem, 4vw, 3rem); }
