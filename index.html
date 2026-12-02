@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Plan raised beds, keep track of garden tasks, and remember what grew with Garden Bed Planner.">
+  <meta name="theme-color" content="#f8f5eb">
+  <title>Garden Bed Planner — Plan your raised-bed garden</title>
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="/garden.js"></script>
+  <script type="module" src="/feedback.js"></script>
+  <script type="module" src="/support.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to content</a>
+  <header class="site-header wrap" id="top">
+    <a class="brand" href="/" aria-label="Garden Bed Planner home">
+      <span class="brand-icon" aria-hidden="true"><i></i></span>
+      Garden Bed Planner
+    </a>
+    <nav id="site-nav" aria-label="Main navigation">
+      <a href="#preview">App preview</a>
+      <a href="#features">Features</a>
+      <a href="#feedback">Feedback</a>
+      <a href="#support">Support</a>
+    </nav>
+  </header>
+  <main id="content" tabindex="-1">
+    <div id="public-site">
+    <section class="hero wrap" aria-labelledby="intro-title">
+      <div class="hero-copy">
+        <p class="eyebrow">For raised-bed gardeners</p>
+        <h1 id="intro-title">Plan what you <em>grow.</em></h1>
+        <p class="hero-description">Lay out your raised beds, keep up with garden tasks, and save the notes and photos you’ll want next season.</p>
+        <a class="button" href="#preview">Explore the planner</a>
+      </div>
+      <figure class="hero-photo">
+        <img src="assets/raised-bed.webp" srcset="assets/raised-bed-small.webp 720w, assets/raised-bed.webp 1448w" sizes="(max-width: 760px) 92vw, 55vw" width="1448" height="1086" fetchpriority="high" alt="A cedar raised bed filled with lettuce, chard, basil, and orange calendula">
+      </figure>
+    </section>
+
+    <section class="preview" id="preview" aria-labelledby="preview-title">
+      <div class="wrap preview-layout">
+        <div class="preview-copy">
+          <p class="eyebrow">App preview</p>
+          <h2 id="preview-title">A look inside a spring garden</h2>
+          <p>Explore a sample planting plan and see how the same garden comes together across Garden, To-Do, and Journal.</p>
+        </div>
+        <div class="demo">
+          <div class="demo-tabs" aria-label="Sample garden views">
+            <a id="garden-tab" href="#garden-panel">Garden</a>
+            <a id="todo-tab" href="#todo-panel">To-Do</a>
+            <a id="journal-tab" href="#journal-panel">Journal</a>
+          </div>
+          <section class="demo-panel" id="garden-panel" aria-labelledby="garden-tab">
+            <div class="panel-heading">
+              <h3>Kitchen garden</h3>
+              <p>4 × 2 ft raised bed</p>
+            </div>
+            <div class="plant-grid" role="img" aria-label="Sample four-by-two-foot grid with a pair of lettuce squares, a square of radishes, a square of basil, and open space for future planting">
+              <div><span class="plant lettuce"></span></div><div><span class="plant lettuce"></span></div>
+              <div><span class="plant radish"></span><span class="plant radish"></span><span class="plant radish"></span><span class="plant radish"></span></div>
+              <div></div><div></div><div></div><div><span class="plant basil"></span></div><div></div>
+            </div>
+            <ul class="legend" aria-label="Plant colors">
+              <li><span class="plant lettuce"></span>Lettuce</li>
+              <li><span class="plant radish"></span>Radishes</li>
+              <li><span class="plant basil"></span>Basil</li>
+            </ul>
+          </section>
+          <section class="demo-panel" id="todo-panel" aria-labelledby="todo-tab">
+            <div class="panel-heading"><h3>Garden to-do</h3><p>Kitchen garden</p></div>
+            <ul class="task-list">
+              <li><span class="task-status done" aria-hidden="true">✓</span><div><strong>Sow radishes</strong><small>Completed</small></div></li>
+              <li><span class="task-status" aria-hidden="true"></span><div><strong>Thin lettuce seedlings</strong><small>To do</small></div></li>
+              <li><span class="task-status" aria-hidden="true"></span><div><strong>Water the basil</strong><small>To do</small></div></li>
+            </ul>
+          </section>
+          <section class="demo-panel" id="journal-panel" aria-labelledby="journal-tab">
+            <div class="panel-heading"><h3>Garden journal</h3><p>May 18</p></div>
+            <article class="journal-entry">
+              <img src="assets/raised-bed-small.webp" width="720" height="540" loading="lazy" alt="Leafy greens growing in a raised bed">
+              <div><h4>First lettuce harvest</h4><p>Picked the outer leaves for dinner. The basil is filling in, and the radishes are almost ready.</p></div>
+            </article>
+          </section>
+        </div>
+      </div>
+    </section>
+
+    <section class="features wrap" id="features" aria-labelledby="features-title">
+      <h2 id="features-title">From planting day to harvest</h2>
+      <div class="feature-grid">
+        <article>
+          <p class="eyebrow">Garden</p>
+          <h3>See what fits in each bed</h3>
+          <p>Set your bed dimensions and use the planting grid to see how plant spacing affects your layout.</p>
+        </article>
+        <article>
+          <p class="eyebrow">To-Do</p>
+          <h3>Keep track of garden work</h3>
+          <p>Give sowing, thinning, and watering a place on your garden list. Check off each task as you go.</p>
+        </article>
+        <article>
+          <p class="eyebrow">Journal</p>
+          <h3>Remember what worked</h3>
+          <p>Add dated notes and photos, and tag the plants you’re writing about so you can revisit them next season.</p>
+        </article>
+      </div>
+    </section>
+    <section class="feedback-section" id="feedback" aria-labelledby="feedback-heading">
+      <div class="wrap community-layout">
+        <div class="community-intro">
+          <h2 id="feedback-heading">Feedback</h2>
+          <p>Suggest a feature or vote for the ideas you’d use most. The requests with the most votes appear first.</p>
+          <button class="button" id="idea-open" type="button" aria-haspopup="dialog">Recommend a feature</button>
+        </div>
+        <div class="community-card">
+          <h3>Feature requests</h3>
+          <p>One vote per request per verified account.</p>
+          <div class="account">
+            <span id="account-status">Checking account…</span>
+            <div class="account-actions">
+              <a class="text-link" id="review-link" href="?review=1" hidden>Review requests</a>
+              <button class="text-link" id="account-action" type="button" hidden></button>
+            </div>
+          </div>
+          <p id="board-status" class="status" role="status">Loading requests…</p>
+          <div id="requests"></div>
+          <noscript>Enable JavaScript to use the feedback board.</noscript>
+        </div>
+      </div>
+    </section>
+    <section class="support-section wrap community-layout" id="support" aria-labelledby="support-heading">
+      <div class="community-intro">
+        <h2 id="support-heading">Support</h2>
+        <p>Have a question or run into a problem? Send a private message and we’ll reply by email.</p>
+      </div>
+      <div class="community-card">
+        <form id="support-form" name="garden-support" method="post" data-netlify="true" netlify-honeypot="company">
+          <input type="hidden" name="form-name" value="garden-support">
+          <label hidden>Leave this field blank <input name="company" tabindex="-1" autocomplete="off"></label>
+          <label>Name <span class="optional">(optional)</span><input name="name" autocomplete="name" maxlength="100"></label>
+          <label>Email address <input name="email" type="email" autocomplete="email" maxlength="254" required></label>
+          <label>How can we help? <textarea name="message" rows="4" maxlength="2000" required></textarea></label>
+          <button class="button" type="submit">Send message</button>
+          <p id="support-status" class="status" role="status"></p>
+        </form>
+      </div>
+    </section>
+    </div>
+    <section class="wrap review-board" id="review-board" hidden aria-labelledby="review-heading">
+      <a href="/#feedback">Back to feedback</a>
+      <header class="review-heading">
+        <div>
+          <h1 id="review-heading">Review feature requests</h1>
+          <p>Approve an idea to publish it for voting, or reject it to remove it from the queue.</p>
+        </div>
+        <button class="text-link" id="review-account-action" type="button" hidden></button>
+      </header>
+      <p id="review-status" class="status" role="status">Loading review queue…</p>
+      <div id="review-requests"></div>
+    </section>
+  </main>
+  <footer class="site-footer" id="site-footer">
+    <div class="wrap footer-content">
+      <a class="brand" href="#top"><span class="brand-icon" aria-hidden="true"><i></i></span>Garden Bed Planner</a>
+      <nav aria-label="Footer navigation"><a href="#feedback">Feedback</a><a href="#support">Support</a></nav>
+    </div>
+  </footer>
+  <dialog id="idea-dialog" aria-labelledby="idea-heading" aria-describedby="idea-description">
+    <button class="close" type="button" aria-label="Close feature form" id="idea-close">×</button>
+    <h2 id="idea-heading">Recommend a feature</h2>
+    <p id="idea-description">Requests stay private until approved. Leave out personal information since approved requests are public.</p>
+    <form id="idea-form">
+      <label for="idea-title">Request title</label>
+      <input id="idea-title" name="title" required minlength="5" maxlength="80" autofocus>
+      <label for="idea-details">What would it help you do?</label>
+      <textarea id="idea-details" name="details" rows="4" required minlength="15" maxlength="700"></textarea>
+      <button class="button" type="submit">Submit request</button>
+      <p id="idea-status" class="status" role="status"></p>
+    </form>
+  </dialog>
+  <dialog id="auth-dialog" aria-labelledby="auth-title" aria-describedby="auth-description">
+    <button class="close" type="button" aria-label="Close sign-in form" id="auth-close">×</button>
+    <h2 id="auth-title">Sign in</h2>
+    <p id="auth-description">Sign in with a verified email account to vote and submit requests.</p>
+    <form id="auth-form">
+      <label id="email-field">Email <input name="email" type="email" autocomplete="email" maxlength="254" required></label>
+      <label id="password-field">Password <input name="password" type="password" autocomplete="current-password" maxlength="128" required></label>
+      <button type="submit" class="button" id="auth-submit">Sign in</button>
+      <p id="auth-status" class="status" role="status"></p>
+    </form>
+    <div class="auth-links"><button type="button" class="text-link" id="auth-switch">Create an account</button><button type="button" class="text-link" id="auth-forgot">Forgot password?</button></div>
+  </dialog>
+  <template id="request-template">
+    <article class="request">
+      <button type="button" class="vote"><strong data-count></strong><span data-vote-label>Vote</span></button>
+      <div><h3></h3><p></p></div>
+    </article>
+  </template>
+  <template id="review-template">
+    <article class="community-card review-card">
+      <h2>Pending request</h2>
+      <form>
+        <label>Public title<input name="title" required minlength="5" maxlength="80"></label>
+        <label>Public details<textarea name="details" required minlength="15" maxlength="700" rows="4"></textarea></label>
+        <div class="review-actions">
+          <button class="button" type="submit">Approve and publish</button>
+          <button class="button secondary" type="button" data-reject>Reject request</button>
+        </div>
+      </form>
+    </article>
+  </template>
+</body>
+</html>
