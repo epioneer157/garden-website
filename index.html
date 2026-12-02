@@ -4,8 +4,9 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Plan raised beds, keep track of garden tasks, and remember what grew with Garden Bed Planner.">
-  <meta name="theme-color" content="#f8f5eb">
+  <meta name="theme-color" content="#222618">
   <title>Garden Bed Planner — Plan your raised-bed garden</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
   <link rel="stylesheet" href="styles.css">
   <script type="module" src="/garden.js"></script>
   <script type="module" src="/feedback.js"></script>
@@ -15,7 +16,7 @@
   <a class="skip-link" href="#content">Skip to content</a>
   <header class="site-header wrap" id="top">
     <a class="brand" href="/" aria-label="Garden Bed Planner home">
-      <span class="brand-icon" aria-hidden="true"><i></i></span>
+      <img class="brand-icon" src="assets/favicon.svg" width="34" height="34" alt="">
       Garden Bed Planner
     </a>
     <nav id="site-nav" aria-label="Main navigation">
@@ -43,45 +44,23 @@
       <div class="wrap preview-layout">
         <div class="preview-copy">
           <p class="eyebrow">App preview</p>
-          <h2 id="preview-title">A look inside a spring garden</h2>
-          <p>Explore a sample planting plan and see how the same garden comes together across Garden, To-Do, and Journal.</p>
+          <h2 id="preview-title">A look inside the app</h2>
+          <p>See how Garden, Todo, and Journal bring your raised beds, tasks, and photos together.</p>
         </div>
         <div class="demo">
-          <div class="demo-tabs" aria-label="Sample garden views">
+          <div class="demo-tabs" aria-label="App screenshots">
             <a id="garden-tab" href="#garden-panel">Garden</a>
-            <a id="todo-tab" href="#todo-panel">To-Do</a>
+            <a id="todo-tab" href="#todo-panel">Todo</a>
             <a id="journal-tab" href="#journal-panel">Journal</a>
           </div>
           <section class="demo-panel" id="garden-panel" aria-labelledby="garden-tab">
-            <div class="panel-heading">
-              <h3>Kitchen garden</h3>
-              <p>4 × 2 ft raised bed</p>
-            </div>
-            <div class="plant-grid" role="img" aria-label="Sample four-by-two-foot grid with a pair of lettuce squares, a square of radishes, a square of basil, and open space for future planting">
-              <div><span class="plant lettuce"></span></div><div><span class="plant lettuce"></span></div>
-              <div><span class="plant radish"></span><span class="plant radish"></span><span class="plant radish"></span><span class="plant radish"></span></div>
-              <div></div><div></div><div></div><div><span class="plant basil"></span></div><div></div>
-            </div>
-            <ul class="legend" aria-label="Plant colors">
-              <li><span class="plant lettuce"></span>Lettuce</li>
-              <li><span class="plant radish"></span>Radishes</li>
-              <li><span class="plant basil"></span>Basil</li>
-            </ul>
+            <img src="assets/preview-garden.webp" width="644" height="1400" loading="lazy" decoding="async" alt="Garden screen showing bed, plot, and seed totals above the raised bed list.">
           </section>
           <section class="demo-panel" id="todo-panel" aria-labelledby="todo-tab">
-            <div class="panel-heading"><h3>Garden to-do</h3><p>Kitchen garden</p></div>
-            <ul class="task-list">
-              <li><span class="task-status done" aria-hidden="true">✓</span><div><strong>Sow radishes</strong><small>Completed</small></div></li>
-              <li><span class="task-status" aria-hidden="true"></span><div><strong>Thin lettuce seedlings</strong><small>To do</small></div></li>
-              <li><span class="task-status" aria-hidden="true"></span><div><strong>Water the basil</strong><small>To do</small></div></li>
-            </ul>
+            <img src="assets/preview-todo.webp" width="644" height="1400" loading="lazy" decoding="async" alt="Todo screen showing dated garden tasks grouped by month, with plant tags and completion controls.">
           </section>
           <section class="demo-panel" id="journal-panel" aria-labelledby="journal-tab">
-            <div class="panel-heading"><h3>Garden journal</h3><p>May 18</p></div>
-            <article class="journal-entry">
-              <img src="assets/raised-bed-small.webp" width="720" height="540" loading="lazy" alt="Leafy greens growing in a raised bed">
-              <div><h4>First lettuce harvest</h4><p>Picked the outer leaves for dinner. The basil is filling in, and the radishes are almost ready.</p></div>
-            </article>
+            <img src="assets/preview-journal.webp" width="644" height="1400" loading="lazy" decoding="async" alt="Journal screen showing dated notes and photos of a snap pea harvest, tomato staking, radish sprouts, and fall carrot planting.">
           </section>
         </div>
       </div>
@@ -163,7 +142,7 @@
   </main>
   <footer class="site-footer" id="site-footer">
     <div class="wrap footer-content">
-      <a class="brand" href="#top"><span class="brand-icon" aria-hidden="true"><i></i></span>Garden Bed Planner</a>
+      <a class="brand" href="#top"><img class="brand-icon" src="assets/favicon.svg" width="34" height="34" alt="">Garden Bed Planner</a>
       <nav aria-label="Footer navigation"><a href="#feedback">Feedback</a><a href="#support">Support</a></nav>
     </div>
   </footer>
